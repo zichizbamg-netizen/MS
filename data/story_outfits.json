@@ -1,6 +1,6 @@
 {
   "zichiz": {
-    "normal": { "name": "Normal", "color": "#f1c84b", "unlock": "default" },
+    "normal": { "name": "Normal", "color": "#f1c84b", "unlock": "default", "collision_scale": 1.475 },
     "evil": { "name": "Zichiz Maligno", "color": "#b44b68", "unlock": "mission_dual_soul" },
     "training": { "name": "Entrenamiento", "color": "#62b6a8", "unlock": "default" },
     "armor": { "name": "Armadura", "color": "#8992a8", "unlock": "future" }

@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10131e">
-  <meta name="description" content="Mystery Souls: campaña de combate 2D data-driven.">
+  <meta name="description" content="Mystery Souls: campaña y modo de prueba de combate 2D.">
   <title>Mystery Souls — El sello final</title>
-  <link rel="stylesheet" href="./ui/styles.css">
+  <link rel="stylesheet" href="./ui/styles.css?v=menu-flow-2">
 </head>
 <body>
   <main id="app">
@@ -16,10 +16,22 @@
       <div class="battle-hud"><div id="p1-hud" aria-label="Estado jugador"></div><div id="round-label">MISIÓN 1</div><div id="p2-hud" aria-label="Estado rival"></div></div>
       <canvas id="battle-canvas" aria-label="Campo de combate"></canvas>
       <footer class="battle-controls"><span>J1: A/D mover · W saltar · F ligero · G pesado · H Ultimate · S bloquear</span><button id="return-select">Abandonar combate</button></footer>
+      <div id="pause-screen" class="pause-overlay" role="dialog" aria-modal="true" aria-labelledby="pause-title" hidden>
+        <section class="pause-card">
+          <p class="eyebrow">COMBATE</p>
+          <h2 id="pause-title">Juego pausado</h2>
+          <div class="pause-actions">
+            <button id="pause-resume" class="primary">Reanudar</button>
+            <button id="pause-restart" class="secondary">Reiniciar combate</button>
+            <button id="pause-menu" class="secondary">Salir al menú principal</button>
+          </div>
+          <small class="pause-key-hint">WASD mover · F seleccionar · Esc reanudar</small>
+        </section>
+      </div>
     </section>
     <section id="rest-screen" class="rest-screen" aria-label="Descanso entre misiones" hidden></section>
     <p id="status" class="status" role="status" aria-live="polite"></p>
   </main>
-  <script type="module" src="./ui/app.js"></script>
+  <script type="module" src="./ui/app.js?v=menu-flow-2"></script>
 </body>
 </html>

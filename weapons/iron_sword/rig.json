@@ -1,0 +1,22 @@
+{
+  "sprite": "assets/weapons/iron_sword.png",
+  "source_size": [456, 222],
+  "grip": [404, 112],
+  "mirror_x": false,
+  "swing": {
+    "windup_angle": 0.9,
+    "followthrough_angle": -0.8,
+    "windup_lunge": -8,
+    "attack_lunge": 22,
+    "body_tilt": 0.05,
+    "shoulder_angle": 0.48,
+    "elbow_angle": -0.42,
+    "attack_shoulder_angle": -0.68,
+    "attack_elbow_angle": 0.35,
+    "attacks": {
+      "light": { "windup_angle": 0.7, "followthrough_angle": -0.65, "windup_lunge": -5, "attack_lunge": 10, "body_tilt": 0.02 },
+      "heavy": { "windup_angle": 1.45, "followthrough_angle": -1.05, "windup_lunge": -12, "attack_lunge": 20, "body_tilt": 0.08 },
+      "ultimate": { "windup_angle": 0.35, "followthrough_angle": -0.25, "windup_lunge": -4, "attack_lunge": 12, "body_tilt": 0.03 }
+    }
+  }
+}

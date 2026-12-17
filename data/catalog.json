@@ -30,5 +30,6 @@
   "story_outfits": "data/story_outfits.json",
   "interface_config": "data/interface.json",
   "ai_config": "data/ai.json",
+  "practice_mode": "data/practice_mode.json",
   "engine_config": "stages/engine_config.json"
 }

@@ -1,0 +1,8 @@
+{
+  "player": { "character": "zichiz", "outfit": "normal", "weapon": "iron_sword" },
+  "opponent": { "character": "zichiz", "outfit": "normal", "weapon": "iron_sword" },
+  "background": "assets/stages/practice_room.png",
+  "background_floor_y": 855,
+  "cpu_opponent": true,
+  "label": "MODO DE PRUEBA · LABORATORIO"
+}

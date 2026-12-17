@@ -1,6 +1,117 @@
 {
-  "sprite": "assets/characters/zichiz/normal.png",
-  "source_size": [496, 895],
-  "scale": 0.16,
-  "origin": [266, 872]
+  "sprite": "assets/characters/zichiz/parts.png",
+  "source_size": [397, 905],
+  "idle_pose": {
+    "sprite": "assets/characters/zichiz/normal.png",
+    "source_size": [496, 895],
+    "weapon_grip": [400, 430],
+    "weapon_angle": -0.35
+  },
+  "scale": 0.235,
+  "origin": [266, 893],
+  "torso": {
+    "rect": [175, 235, 73, 163],
+    "pivot": [36.5, 160],
+    "anchor": [246, 414],
+    "scale": [1.25, 1.44],
+    "sockets": {
+      "neck": [36.5, 41],
+      "shoulder_left": [9, 20],
+      "shoulder_right": [64, 20],
+      "hip_left": [15, 160],
+      "hip_right": [58, 160]
+    }
+  },
+  "poses": {
+    "idle": {
+      "leftShoulder": 0, "leftElbow": 0, "rightShoulder": 0, "rightElbow": 0,
+      "leftThigh": 0, "leftKnee": 0, "rightThigh": 0, "rightKnee": 0, "head": 0,
+      "torsoTilt": 0, "lunge": 0, "weaponAngle": -0.35
+    },
+    "walk": {
+      "leftShoulder": -0.15, "leftElbow": 0.1, "rightShoulder": 0.15, "rightElbow": -0.1,
+      "leftThigh": 0, "leftKnee": 0, "rightThigh": 0, "rightKnee": 0, "head": 0,
+      "torsoTilt": 0, "lunge": 0, "weaponAngle": -0.35
+    },
+    "guard": {
+      "leftShoulder": 1.7, "leftElbow": 0.25, "rightShoulder": 2.6, "rightElbow": 0.9,
+      "leftThigh": -0.18, "leftKnee": 0.12, "rightThigh": 0.18, "rightKnee": 0.12,
+      "head": -0.04, "torsoTilt": -0.04, "lunge": 0, "weaponAngle": 1
+    },
+    "hit": {
+      "leftShoulder": -0.7, "leftElbow": 0.1, "rightShoulder": -0.65, "rightElbow": 0.15,
+      "leftThigh": -0.08, "leftKnee": 0, "rightThigh": 0.12, "rightKnee": 0,
+      "head": 0.12, "torsoTilt": 0.16, "lunge": -8, "weaponAngle": 0
+    }
+  },
+  "animations": {
+    "light": {
+      "startup": [
+        { "at": 0, "pose": { "rightShoulder": 0, "rightElbow": 0, "leftShoulder": 0 } },
+        { "at": 1, "pose": { "rightShoulder": 2.2, "rightElbow": 0.7, "leftShoulder": 0.15, "torsoTilt": -0.05 } }
+      ],
+      "active": [
+        { "at": 0, "pose": { "rightShoulder": 2.2, "rightElbow": 0.7, "leftShoulder": 0.15, "torsoTilt": -0.05 } },
+        { "at": 1, "pose": { "rightShoulder": 1.8, "rightElbow": 0.3, "leftShoulder": 0.45, "torsoTilt": 0.08, "lunge": 8 } }
+      ],
+      "recovery": [
+        { "at": 0, "pose": { "rightShoulder": 1.8, "rightElbow": 0.3, "leftShoulder": 0.45, "torsoTilt": 0.08, "lunge": 8 } },
+        { "at": 1, "pose": { "rightShoulder": 0, "rightElbow": 0, "leftShoulder": 0, "torsoTilt": 0, "lunge": 0 } }
+      ]
+    },
+    "heavy": {
+      "startup": [
+        { "at": 0, "pose": { "rightShoulder": 0.15, "rightElbow": 0.1, "leftShoulder": -0.2 } },
+        { "at": 1, "pose": { "rightShoulder": 2.7, "rightElbow": 1.1, "leftShoulder": 0.45, "torsoTilt": -0.12 } }
+      ],
+      "active": [
+        { "at": 0, "pose": { "rightShoulder": 2.35, "rightElbow": 0.35, "leftShoulder": 1.25, "leftElbow": 0.95, "leftThigh": -0.2, "rightThigh": 0.2, "torsoTilt": -0.12 } },
+        { "at": 1, "pose": { "rightShoulder": 2.1, "rightElbow": -0.55, "leftShoulder": 1.25, "leftElbow": 0.95, "leftThigh": -0.6, "rightThigh": 0.6, "leftKnee": 0.4, "rightKnee": 0.4, "torsoTilt": 0.22, "lunge": 28 } }
+      ],
+      "recovery": [
+        { "at": 0, "pose": { "rightShoulder": 2.1, "rightElbow": -0.55, "leftShoulder": 1.25, "leftElbow": 0.95, "leftThigh": -0.6, "rightThigh": 0.6, "leftKnee": 0.4, "rightKnee": 0.4, "torsoTilt": 0.22, "lunge": 28 } },
+        { "at": 1, "pose": { "rightShoulder": 0, "rightElbow": 0, "leftShoulder": 0, "torsoTilt": 0, "lunge": 0 } }
+      ]
+    },
+    "ultimate": {
+      "startup": [
+        { "at": 0, "pose": { "leftShoulder": 0, "leftElbow": 0, "rightShoulder": 0.4, "rightElbow": 0.2 } },
+        { "at": 1, "pose": { "leftShoulder": 1.25, "leftElbow": 0.95, "rightShoulder": 0.2, "rightElbow": 0.1, "torsoTilt": -0.08 } }
+      ],
+      "active": [
+        { "at": 0, "pose": { "leftShoulder": 1.25, "leftElbow": 0.95, "rightShoulder": 0.2, "rightElbow": 0.1, "torsoTilt": -0.08 } },
+        { "at": 1, "pose": { "leftShoulder": 1.25, "leftElbow": 0.95, "rightShoulder": 0.1, "rightElbow": 0.05, "torsoTilt": 0.08, "lunge": 18 } }
+      ],
+      "recovery": [
+        { "at": 0, "pose": { "leftShoulder": 1.25, "leftElbow": 0.95, "rightShoulder": 0.1, "rightElbow": 0.05, "torsoTilt": 0.08, "lunge": 18 } },
+        { "at": 1, "pose": { "leftShoulder": 0, "leftElbow": 0, "rightShoulder": 0, "rightElbow": 0, "torsoTilt": 0, "lunge": 0 } }
+      ]
+    }
+  },
+  "parts": {
+    "head": { "rect": [116, 11, 137, 177], "a": [65, 177], "scale": [1.4, 1] },
+    "upper_arm_left": { "rect": [49, 198, 44, 150], "a": [16, 16], "b": [18, 121], "rest_a": [211.625, 212.4], "rest_b": [153, 387] },
+    "forearm_left": { "rect": [62, 364, 39, 106], "a": [13, 12], "b": [5, 80], "rest_a": [153, 387], "rest_b": [123, 435] },
+    "hand_left": { "rect": [37, 518, 54, 89], "a": [28, 13], "scale": [1.4, 1.4] },
+    "upper_arm_right": { "rect": [330, 211, 44, 150], "a": [16, 16], "b": [18, 121], "rest_a": [280.375, 212.4], "rest_b": [345, 387] },
+    "forearm_right": { "rect": [333, 392, 51, 106], "a": [19, 13], "b": [20, 64], "rest_a": [345, 387], "rest_b": [396, 431] },
+    "hand_right": { "rect": [330, 514, 54, 60], "a": [28, 13], "scale": [1.4, 1.4], "weapon_grip": [37, 38] },
+    "thigh_left": { "rect": [131, 440, 61, 213], "a": [25, 23], "b": [22, 210], "rest_a": [219.125, 414], "rest_b": [201, 625] },
+    "lower_leg_left": { "rect": [97, 686, 87, 211], "a": [50, 25], "b": [29, 150], "rest_a": [201, 625], "rest_b": [151, 802] },
+    "thigh_right": { "rect": [231, 440, 60, 214], "a": [28, 29], "b": [51, 196], "rest_a": [272.875, 414], "rest_b": [296, 625] },
+    "lower_leg_right": { "rect": [207, 687, 87, 212], "a": [79, 27], "b": [104, 144], "rest_a": [296, 625], "rest_b": [333, 790] }
+  },
+  "connections": [
+    { "a": "head.A", "b": "torso.B.neck" },
+    { "a": "upper_arm_left.A", "b": "torso.B.shoulder_left" },
+    { "a": "forearm_left.A", "b": "upper_arm_left.B" },
+    { "a": "hand_left.A", "b": "forearm_left.B" },
+    { "a": "upper_arm_right.A", "b": "torso.B.shoulder_right" },
+    { "a": "forearm_right.A", "b": "upper_arm_right.B" },
+    { "a": "hand_right.A", "b": "forearm_right.B" },
+    { "a": "thigh_left.A", "b": "torso.B.hip_left" },
+    { "a": "lower_leg_left.A", "b": "thigh_left.B" },
+    { "a": "thigh_right.A", "b": "torso.B.hip_right" },
+    { "a": "lower_leg_right.A", "b": "thigh_right.B" }
+  ]
 }
