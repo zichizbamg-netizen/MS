@@ -78,7 +78,7 @@ La base adicional `MYSTERY_SOULS_DATABASE/` conserva registros estructurados, tr
 
 ## Arte y animación
 
-Zichiz usa un rig 2D de Canvas con las piezas de `assets/characters/zichiz/parts.png`. Los recortes y puntos de articulación se configuran en `characters/zichiz/rig.json`; el renderer los anima según el estado de combate. Sus outfits recolorean la ropa sin alterar la piel ni el cabello. Los demás personajes siguen usando el placeholder hasta que tengan sprites propios.
+Zichiz Normal usa una pose estática ensamblada en `assets/characters/zichiz/normal.png`; la lámina de piezas transparente se conserva en `assets/characters/zichiz/parts.png` para el siguiente paso de articulación. Los demás outfits y personajes siguen con el placeholder hasta revisar esta pose.
 
 ## Desarrollo
 

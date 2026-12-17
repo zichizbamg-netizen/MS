@@ -77,7 +77,10 @@ async function startMission() {
   if (mission.required_player_outfit && !isUnlocked(selectedFighter, mission.required_player_outfit)) return setStatus('Completa Alma dual para desbloquear Zichiz Maligno.');
   try {
     setStatus(interfaceConfig.loading_text);
-    await preloadCharacterRig([selectedFighter, mission.opponent]);
+    await preloadCharacterRig([
+      { id: selectedFighter, outfit: selectedOutfit },
+      { id: mission.opponent, outfit: mission.opponent_outfit ?? 'normal' }
+    ]);
     selectScreen.hidden = true; battleScreen.hidden = false; restScreen.hidden = true;
     engine = new FightingEngine(document.querySelector('#battle-canvas'), (canvas, fighters, camera, config) => {
       renderBattle(canvas, fighters, camera, config);

@@ -1,25 +1,6 @@
 {
-  "sheet": "assets/characters/zichiz/parts.png",
-  "source_size": [401, 902],
-  "parts": {
-    "head": [55, 0, 140, 181],
-    "torso": [145, 230, 73, 163],
-    "upper_arm": [45, 193, 46, 149],
-    "forearm": [58, 359, 39, 106],
-    "hand": [29, 512, 58, 88],
-    "thigh": [94, 435, 94, 210],
-    "shin": [18, 684, 108, 209]
-  },
-  "body": {
-    "scale": 1,
-    "head": { "center": [0, -134], "size": [29, 36] },
-    "torso": { "center": [0, -99], "size": [25, 34] },
-    "shoulders": [[-12, -105], [12, -105]],
-    "upper_arm_size": [10, 30],
-    "forearm_size": [9, 21],
-    "hand_size": [12, 17],
-    "hips": [[-8, -75], [8, -75]],
-    "thigh_size": [18, 38],
-    "shin_size": [20, 38]
-  }
+  "sprite": "assets/characters/zichiz/normal.png",
+  "source_size": [496, 895],
+  "scale": 0.16,
+  "origin": [266, 872]
 }

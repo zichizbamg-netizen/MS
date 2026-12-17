@@ -11,14 +11,13 @@ export function renderBattle(canvas, fighters, camera, config) {
   context.save(); context.translate(width / 2, height * 0.9); context.scale(camera.zoom, camera.zoom); context.translate(-camera.x, -config.stage.floor_y);
   context.fillStyle = '#30364a'; context.fillRect(0, config.stage.floor_y, config.stage.width, 500);
   fighters.forEach((fighter) => {
-    if (fighter.id === 'zichiz') drawZichiz(context, fighter);
+    if (fighter.id === 'zichiz' && fighter.outfit?.id === 'normal') drawZichiz(context, fighter);
     else {
       context.fillStyle = fighter.outfit?.color ?? '#f1c84b';
       context.fillRect(fighter.x - 24, fighter.y - 138, 48, 138);
     }
     context.fillStyle = '#fff'; context.font = 'bold 18px system-ui'; context.textAlign = 'center';
-    const labelOffset = fighter.id === 'zichiz' ? 178 : 155;
-    context.fillText(fighter.outfit?.name ? `${fighter.name} · ${fighter.outfit.name}` : fighter.name, fighter.x, fighter.y - labelOffset);
+    context.fillText(fighter.outfit?.name ? `${fighter.name} · ${fighter.outfit.name}` : fighter.name, fighter.x, fighter.y - 155);
     if (fighter.attack) {
       const box = fighter.collisionVolumes().attack;
       if (box) { context.globalAlpha = 0.35; context.fillStyle = '#ff4259'; context.fillRect(box.x, box.y, box.width, box.height); context.globalAlpha = 1; }
