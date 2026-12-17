@@ -15,6 +15,10 @@ Mystery Souls es un motor de lucha 2D data-driven desarrollado para navegador. U
 
 La campaña termina actualmente con la misión **El filo del destino**, donde Zichiz Gold Armor o Yulis Gold Armor se enfrentan a Zichiz Corrupto.
 
+## Abrir el juego rápido
+
+Puedes jugar directamente en: **[Mystery Souls](https://zichizbamg-netizen.github.io/MS/)**
+
 ## Ejecutar
 
 Sirve el repositorio con HTTP; los módulos JavaScript y los archivos JSON no deben cargarse desde `file://`.
