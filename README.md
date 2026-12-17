@@ -76,6 +76,10 @@ Las armas disponibles se agrupan en `weapons/<id>/` y cada una mantiene su confi
 
 La base adicional `MYSTERY_SOULS_DATABASE/` conserva registros estructurados, transformaciones, sistemas de combate, esquemas JSON y plantillas para ampliar el juego.
 
+## Arte y animación
+
+Zichiz usa un rig 2D de Canvas con las piezas de `assets/characters/zichiz/parts.png`. Los recortes y puntos de articulación se configuran en `characters/zichiz/rig.json`; el renderer los anima según el estado de combate. Sus outfits recolorean la ropa sin alterar la piel ni el cabello. Los demás personajes siguen usando el placeholder hasta que tengan sprites propios.
+
 ## Desarrollo
 
 El código principal está organizado como módulos ES y consume JSON desde el navegador. Las rutas configuradas usan la raíz del proyecto, por lo que el servidor HTTP debe ejecutarse desde la raíz del repositorio.

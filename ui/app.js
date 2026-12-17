@@ -1,6 +1,7 @@
 import { loadJson } from '../engine/data-loader.js';
 import { FightingEngine } from '../engine/engine.js';
 import { renderBattle, renderHud } from './renderer.js';
+import { preloadCharacterRig } from './character-rig.js';
 import { SaveManager } from '../save/save-manager.js';
 
 const selectScreen = document.querySelector('#select-screen');
@@ -76,6 +77,7 @@ async function startMission() {
   if (mission.required_player_outfit && !isUnlocked(selectedFighter, mission.required_player_outfit)) return setStatus('Completa Alma dual para desbloquear Zichiz Maligno.');
   try {
     setStatus(interfaceConfig.loading_text);
+    await preloadCharacterRig([selectedFighter, mission.opponent]);
     selectScreen.hidden = true; battleScreen.hidden = false; restScreen.hidden = true;
     engine = new FightingEngine(document.querySelector('#battle-canvas'), (canvas, fighters, camera, config) => {
       renderBattle(canvas, fighters, camera, config);

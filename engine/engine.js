@@ -57,8 +57,8 @@ export class FightingEngine {
     }
     const outfitId = requestedOutfit || 'normal';
     const outfit = this.outfits[id]?.[outfitId];
-    if (requestedOutfit && !outfit) throw new Error(`Outfit no configurado: ${id}/${outfitId}`);
-    return { bundle, weapon, outfit: outfit ?? { id: outfitId, name: outfitId, color: '#f1c84b' } };
+    if (requestedOutfit && this.outfits[id] && !outfit) throw new Error(`Outfit no configurado: ${id}/${outfitId}`);
+    return { bundle, weapon, outfit: outfit ? { ...outfit, id: outfitId } : { id: outfitId, name: outfitId, color: '#f1c84b' } };
   }
 
   start() {
